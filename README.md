@@ -27,9 +27,9 @@
 
 ## 打赏
 随意打赏，是否打赏不作为更新和使用的承诺。如需公开请在附言中注明
-!['微信']('./snapshot/wx.jpg')    !['支付宝']('./snapshot/ali.jpg')
+!['微信']('snapshot/wx.jpg')    !['支付宝']('snapshot/ali.jpg')
 
 
 ## 问题截图
 #### 千牛提示软件兼容问题：
-!['千牛提示软件兼容问题']('./snapshot/qianniu.png')
+!['千牛提示软件兼容问题']('snapshot/qianniu.png')
